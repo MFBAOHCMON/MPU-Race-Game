@@ -351,6 +351,38 @@
   middleBox19.position.y = 4.2
   car.add(middleBox19)
 
+  const middleBox20 = new THREE.Mesh(
+   new THREE.BoxGeometry(3,0.2,0.3),
+   new THREE.MeshPhongMaterial({color: "gray"})
+  )
+  middleBox20.position.z = -5.2
+  car.add(middleBox20)
+
+  const middleBox21 = middleBox20.clone()
+  middleBox21.position.y = 0.5
+  car.add(middleBox21)
+
+  const middleBox22 = new THREE.Mesh(
+   new THREE.BoxGeometry(3,1,0.2),
+   new THREE.MeshPhongMaterial({color: "gray"})
+  )
+  middleBox22.position.y = 0.25
+  middleBox22.position.z = -5.45
+  car.add(middleBox22)
+
+  const middleBox23 = new THREE.Mesh(
+   new THREE.BoxGeometry(0.5,0.5,0.5),
+   new THREE.MeshPhongMaterial({color: "yellow"})
+  )
+  middleBox23.position.y = 1.2
+  middleBox23.position.x = 1.9
+  middleBox23.position.z= -5.3
+  car.add(middleBox23)
+
+  const middleBox24 = middleBox23.clone()
+  middleBox24.position.x = -1.9
+  car.add(middleBox24)
+
   const floor = new THREE.Mesh(
    new THREE.BoxGeometry(1000, 0, 1000),
    new THREE.MeshBasicMaterial({ color: "#218A21" })
